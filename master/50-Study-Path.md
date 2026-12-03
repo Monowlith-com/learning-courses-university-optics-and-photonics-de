@@ -1,24 +1,27 @@
 ---
-document_id: "university_optics_and_photonics_de:studienweg"
-series_id: "university_optics_and_photonics_de:_index"
-series_part: 19
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "Studienweg"
-author: "Stephan Kühn"
-document_type: "Begleitmaterial"
-project_name: "Learning Courses"
-course: "Optik und Photonik"
-language: "de"
-group: "Kursmaterial"
-study_level: "Bachelor-Grundlagen"
-study_role: "Kursbegleitung"
-categories: ["Bildung/Lernkurse", "Universität/Optik und Photonik"]
-keywords: ["Studienweg"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-optics-and-photonics-de"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_optics_and_photonics_de:studienweg
+series_id: university_optics_and_photonics_de:_index
+series_part: 21
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: Studienweg
+author: Stephan Kühn
+document_type: Begleitmaterial
+project_name: Learning Courses
+course: Optik und Photonik
+language: de
+group: Kursmaterial
+study_level: Bachelor-Grundlagen
+study_role: Kursbegleitung
+categories:
+- Bildung/Lernkurse
+- Universität/Optik und Photonik
+keywords:
+- Studienweg
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-optics-and-photonics-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Studienweg {#studienweg}
@@ -33,6 +36,8 @@ license: "CC BY-NC-SA 4.0 International"
 - [M6 – Photonen, Laser und Detektoren](30-M06-L01.md) — Löse die Aufgaben, bevor du den nächsten Abschnitt beginnst.
 - [M7 – Optoelektronik und integrierte Photonik](30-M07-L01.md) — Löse die Aufgaben, bevor du den nächsten Abschnitt beginnst.
 - [M8 – Moderne Photonik und Systementwurf](30-M08-L01.md) — Löse die Aufgaben, bevor du den nächsten Abschnitt beginnst.
+
+- [M9 – Vertiefung: Optische Abbildungssysteme](30-M09-L01.md) — Vertiefe die Verfahren anhand der Rechen- und Anwendungsbeispiele.
 
 ## Selbstprüfung {#S2}
 

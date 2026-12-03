@@ -1,31 +1,34 @@
 ---
-document_id: "university_optics_and_photonics_de:_index"
-series_id: "university_optics_and_photonics_de:_index"
+document_id: university_optics_and_photonics_de:_index
+series_id: university_optics_and_photonics_de:_index
 series_part: 2
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "Universität · Optik und Photonik"
-author: "Stephan Kühn"
-document_type: "Kursübersicht"
-project_name: "Learning Courses"
-course: "Optik und Photonik"
-language: "de"
-group: "Kursmaterial"
-study_level: "Bachelor-Grundlagen"
-study_role: "Kursbegleitung"
-categories: ["Bildung/Lernkurse", "Universität/Optik und Photonik"]
-keywords: ["Optik und Photonik"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-optics-and-photonics-de"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: Universität · Optik und Photonik
+author: Stephan Kühn
+document_type: Kursübersicht
+project_name: Learning Courses
+course: Optik und Photonik
+language: de
+group: Kursmaterial
+study_level: Bachelor-Grundlagen
+study_role: Kursbegleitung
+categories:
+- Bildung/Lernkurse
+- Universität/Optik und Photonik
+keywords:
+- Optik und Photonik
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-optics-and-photonics-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Kursübersicht – Universität · Optik und Photonik {#kurseinstieg}
 
 ## Ziel und Einstieg {#S1}
 
-Dieser kompakte zweisprachige Selbstlernkurs richtet sich an Studierende und Studieninteressierte auf Hochschul-Grundlagenniveau. Vorwissen: Grundlagen der Physik, Trigonometrie, komplexe Zahlen und Differentialrechnung. Die Lernziele sind, die grundlegenden Modelle zu erklären, Beispiele selbst nachzurechnen und Schlussfolgerungen an ihren Annahmen zu prüfen. 8 Module mit 16 Lektionen sind ausgearbeitet. Der Kurs verleiht keinen Hochschulabschluss.
+Dieser kompakte zweisprachige Selbstlernkurs richtet sich an Studierende und Studieninteressierte auf Hochschul-Grundlagenniveau. Vorwissen: Grundlagen der Physik, Trigonometrie, komplexe Zahlen und Differentialrechnung. Die Lernziele sind, die grundlegenden Modelle zu erklären, Beispiele selbst nachzurechnen und Schlussfolgerungen an ihren Annahmen zu prüfen. 9 Module mit 18 Lektionen sind ausgearbeitet. Der Kurs verleiht keinen Hochschulabschluss.
 
 ## Module und Lektionen {#S2}
 
@@ -84,6 +87,11 @@ Schwerpunkt: Frequenzverdopplung, Gruppenlaufzeit, Auflösung, Unsicherheitsbudg
 
 - [M8-L1 – Nichtlineare Optik und ultrakurze Pulse](30-M08-L01.md)
 - [M8-L2 – Optische Messkette, Bildqualität und Unsicherheit](30-M08-L02.md)
+
+### M9 – Vertiefung: Optische Abbildungssysteme {#M9}
+
+- [M9-L1 – Linsensysteme und Strahlmatrizen](30-M09-L01.md)
+- [M9-L2 – Aberrationen und Blenden](30-M09-L02.md)
 
 ## Kursbegleitung {#S3}
 
